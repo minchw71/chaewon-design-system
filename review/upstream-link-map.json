@@ -1,0 +1,596 @@
+[
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/gates.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/gates.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/redesign.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/redesign.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/brand-truth.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/brand-truth.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/anatomy.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/anatomy.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/macrostructures.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/macrostructures.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/direction.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/direction.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/layout.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/layout.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/anatomy.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/anatomy.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/imagery.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/imagery.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/craft.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/craft.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/gates.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/gates.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/patterns.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/patterns.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/export-formats.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/export-formats.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/gates.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/gates.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+    "target": "references/flow.md",
+    "resolution": "https://github.com/Nutlope/hallmark/blob/7ec868225c6caa040558c321ee0fefa0e73f83a8/skills/hallmark/references/flow.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/improve-animations/SKILL.md.txt",
+    "target": "AUDIT.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/improve-animations/AUDIT.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/improve-animations/SKILL.md.txt",
+    "target": "PLAN-TEMPLATE.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/improve-animations/PLAN-TEMPLATE.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/improve-animations/SKILL.md.txt",
+    "target": "AUDIT.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/improve-animations/AUDIT.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/improve-animations/SKILL.md.txt",
+    "target": "PLAN-TEMPLATE.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/improve-animations/PLAN-TEMPLATE.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/prototype/SKILL.md.txt",
+    "target": "PICKER.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/prototype/PICKER.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/prototype/SKILL.md.txt",
+    "target": "PICKER.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/prototype/PICKER.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/review-animations/SKILL.md.txt",
+    "target": "STANDARDS.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/review-animations/STANDARDS.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/review-animations/SKILL.md.txt",
+    "target": "STANDARDS.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/review-animations/STANDARDS.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/review-animations/SKILL.md.txt",
+    "target": "STANDARDS.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/review-animations/STANDARDS.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/animate-expo/SKILL.md.txt",
+    "target": "RECIPES.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/animate-expo/RECIPES.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/animate/SKILL.md.txt",
+    "target": "RECIPES.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/animate/RECIPES.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/ask-sonner/SKILL.md.txt",
+    "target": "API.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/ask-sonner/API.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/emilkowalski/skills/skills/break-ui/SKILL.md.txt",
+    "target": "CATALOG.md",
+    "resolution": "https://github.com/emilkowalski/skills/blob/2d228630ba1446365f614a108cb8252f1feda202/skills/break-ui/CATALOG.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/new-work.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/new-work.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/craft-floor.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/craft-floor.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/craft-floor.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/craft-floor.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/new-work.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/new-work.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/operate.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/operate.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/craft.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/craft.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/shape.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/shape.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/init.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/init.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/document.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/document.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/extract.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/extract.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/critique.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/critique.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/audit.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/audit.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/audit.native.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/audit.native.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/polish.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/polish.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/bolder.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/bolder.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/quieter.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/quieter.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/distill.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/distill.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/harden.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/harden.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/onboard.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/onboard.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/animate.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/animate.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/colorize.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/colorize.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/typeset.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/typeset.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/layout.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/layout.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/delight.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/delight.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/overdrive.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/overdrive.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/clarify.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/clarify.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/adapt.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/adapt.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/adapt.native.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/adapt.native.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/optimize.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/optimize.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/live.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/live.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/generate.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/generate.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/routing.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/routing.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/routing.md#workflow-questions",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/routing.md#workflow-questions",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/hooks.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/hooks.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+    "target": "reference/doctor.md",
+    "resolution": "https://github.com/pbakaus/impeccable/blob/414603bf14c7a344edb466bb1f85690c77ce8b7d/.claude/skills/impeccable/reference/doctor.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/INIT.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/INIT.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/SUPERDESIGN.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/SUPERDESIGN.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/WEBSITE.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/WEBSITE.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/PRESENTATION.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/PRESENTATION.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/GRAPHIC.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/GRAPHIC.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/ASSET_GENERATION.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/ASSET_GENERATION.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/RESUME.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/RESUME.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/design-with-your-model.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/design-with-your-model.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/SUPERDESIGN.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/SUPERDESIGN.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/SUPERDESIGN.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/SUPERDESIGN.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/WEBSITE.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/WEBSITE.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/GRAPHIC.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/GRAPHIC.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/PRESENTATION.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/PRESENTATION.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/ASSET_GENERATION.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/ASSET_GENERATION.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/RESUME.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/RESUME.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/INIT.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/INIT.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/RESUME.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/RESUME.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/RESUME.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/RESUME.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/SUPERDESIGN.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/SUPERDESIGN.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/RESUME.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/RESUME.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/design-with-your-model.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/design-with-your-model.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/SUPERDESIGN.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/SUPERDESIGN.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/GRAPHIC.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/GRAPHIC.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/SUPERDESIGN.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/SUPERDESIGN.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/SUPERDESIGN.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/SUPERDESIGN.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/WEBSITE.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/WEBSITE.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/GRAPHIC.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/GRAPHIC.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/SUPERDESIGN.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/SUPERDESIGN.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+    "target": "references/ASSET_GENERATION.md",
+    "resolution": "https://github.com/superdesigndev/superdesign-skill/blob/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b/skills/superdesign/references/ASSET_GENERATION.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/heygen-com/hyperframes/skills/slideshow/SKILL.md.txt",
+    "target": "../hyperframes/references/plugin-installation.md",
+    "resolution": "https://github.com/heygen-com/hyperframes/blob/c618724a5f066d3dbe0aee0ac334434d1c59e961/skills/slideshow/../hyperframes/references/plugin-installation.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/heygen-com/hyperframes/skills/figma/SKILL.md.txt",
+    "target": "../hyperframes/references/plugin-installation.md",
+    "resolution": "https://github.com/heygen-com/hyperframes/blob/c618724a5f066d3dbe0aee0ac334434d1c59e961/skills/figma/../hyperframes/references/plugin-installation.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/heygen-com/hyperframes/skills/hyperframes-cli/SKILL.md.txt",
+    "target": "../hyperframes/references/plugin-installation.md",
+    "resolution": "https://github.com/heygen-com/hyperframes/blob/c618724a5f066d3dbe0aee0ac334434d1c59e961/skills/hyperframes-cli/../hyperframes/references/plugin-installation.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/heygen-com/hyperframes/skills/hyperframes-registry/SKILL.md.txt",
+    "target": "../hyperframes/references/plugin-installation.md",
+    "resolution": "https://github.com/heygen-com/hyperframes/blob/c618724a5f066d3dbe0aee0ac334434d1c59e961/skills/hyperframes-registry/../hyperframes/references/plugin-installation.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/heygen-com/hyperframes/skills/hyperframes/SKILL.md.txt",
+    "target": "references/plugin-installation.md",
+    "resolution": "https://github.com/heygen-com/hyperframes/blob/c618724a5f066d3dbe0aee0ac334434d1c59e961/skills/hyperframes/references/plugin-installation.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/heygen-com/hyperframes/skills/media-use/SKILL.md.txt",
+    "target": "../hyperframes/references/plugin-installation.md",
+    "resolution": "https://github.com/heygen-com/hyperframes/blob/c618724a5f066d3dbe0aee0ac334434d1c59e961/skills/media-use/../hyperframes/references/plugin-installation.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  },
+  {
+    "source": "sources/heygen-com/hyperframes/skills/remotion-to-hyperframes/SKILL.md.txt",
+    "target": "../hyperframes/references/plugin-installation.md",
+    "resolution": "https://github.com/heygen-com/hyperframes/blob/c618724a5f066d3dbe0aee0ac334434d1c59e961/skills/remotion-to-hyperframes/../hyperframes/references/plugin-installation.md",
+    "status": "upstream-relative-reference; supporting files not bundled; do not execute"
+  }
+]

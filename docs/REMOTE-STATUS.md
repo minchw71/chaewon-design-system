@@ -1,0 +1,3 @@
+# Remote preparation status
+
+No remote repository was created and no push was attempted. The GitHub connector successfully identified existing account minchw71 through a read-only action. Local Git and gh are installed. `gh auth status` reports its existing GH_TOKEN invalid; no token was read or printed. The GitHub connector supports repository writes to existing repositories, but no create-repository tool is exposed in this session. A new private repository and usable push authentication are therefore unverified/pending. Do not create credentials or use deployment tools as a workaround. Local source preparation is independent of this blocker.

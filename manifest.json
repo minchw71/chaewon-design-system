@@ -1,0 +1,1320 @@
+{
+  "version": 1,
+  "review_date": "2026-10-27",
+  "sources": [
+    {
+      "repo": "elayadesign/ai-design-skills",
+      "url": "https://github.com/elayadesign/ai-design-skills",
+      "commit": "5e578402da175cdc539c900e4b09ceecfadcb37c",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 2,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "status": "included-passive-held-registration",
+      "license": "Apache-2.0",
+      "skill_snapshots": 1,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "status": "included-passive-held-registration",
+      "license": "MIT (ui-styling subtree Apache-2.0)",
+      "skill_snapshots": 7,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "commit": "7ec868225c6caa040558c321ee0fefa0e73f83a8",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 1,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 15,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "commit": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "status": "held-license-reference-only",
+      "license": "unverified-no-license-file",
+      "skill_snapshots": 0,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "madebymustafa/design-taste",
+      "url": "https://github.com/madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 24,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "commit": "12af471f627f866411b4bd785b19646d3672784c",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 1,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "commit": "414603bf14c7a344edb466bb1f85690c77ce8b7d",
+      "status": "included-passive-held-registration",
+      "license": "Apache-2.0",
+      "skill_snapshots": 1,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "miqdadbadjuber/anti-slop",
+      "url": "https://github.com/miqdadbadjuber/anti-slop",
+      "commit": "5ca57fe37c60670064abf3beae775e3dad6687a1",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 6,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "Jakeschincariol/replica-skill",
+      "url": "https://github.com/Jakeschincariol/replica-skill",
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 4,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "superdesigndev/superdesign-skill",
+      "url": "https://github.com/superdesigndev/superdesign-skill",
+      "commit": "f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 1,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "marvkr/better-design",
+      "url": "https://github.com/marvkr/better-design",
+      "commit": "175e7ba49bcf83857abc32933686b5aa3abb197e",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 1,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "Manavarya09/design-extract",
+      "url": "https://github.com/Manavarya09/design-extract",
+      "commit": "d2c28da8aae3098a7f7dc02fb4355f3f803edb6c",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 1,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "Hmbown/taste",
+      "url": "https://github.com/Hmbown/taste",
+      "commit": "c9ec83bebd0fbb3b75526d846240e0bcd71e1314",
+      "status": "held-license-reference-only",
+      "license": "unverified-no-license-file",
+      "skill_snapshots": 0,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "commit": "30d4553ecd46fbc5212fd0ff006ae43af522158b",
+      "status": "held-license-reference-only",
+      "license": "unverified-no-license-file",
+      "skill_snapshots": 0,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "status": "included-passive-held-registration",
+      "license": "Apache-2.0",
+      "skill_snapshots": 13,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 1,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "Leonxlnx/taste-skill-classics",
+      "url": "https://github.com/Leonxlnx/taste-skill-classics",
+      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 7,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "Leonxlnx/imagegen-skills",
+      "url": "https://github.com/Leonxlnx/imagegen-skills",
+      "commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "status": "included-passive-held-registration",
+      "license": "MIT",
+      "skill_snapshots": 4,
+      "scope": "Selected design skill entries and applicable license texts; supporting scripts/assets/engines not bundled."
+    },
+    {
+      "repo": "DavidHDev/canvas-ui",
+      "url": "https://github.com/DavidHDev/canvas-ui",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "ui"
+    },
+    {
+      "repo": "paper-design/shaders",
+      "url": "https://github.com/paper-design/shaders",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "ui"
+    },
+    {
+      "repo": "ui-layouts/uilayouts",
+      "url": "https://github.com/ui-layouts/uilayouts",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "ui"
+    },
+    {
+      "repo": "Hyperiux-Immersion-Labs/hyperiux-components",
+      "url": "https://github.com/Hyperiux-Immersion-Labs/hyperiux-components",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "ui"
+    },
+    {
+      "repo": "ibelick/motion-primitives",
+      "url": "https://github.com/ibelick/motion-primitives",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "ui"
+    },
+    {
+      "repo": "ui-layouts/cursify",
+      "url": "https://github.com/ui-layouts/cursify",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "ui"
+    },
+    {
+      "repo": "akaieuan/trickle-UI-kit",
+      "url": "https://github.com/akaieuan/trickle-UI-kit",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "ui"
+    },
+    {
+      "repo": "ruucm/shadergradient",
+      "url": "https://github.com/ruucm/shadergradient",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "ui"
+    },
+    {
+      "repo": "paper-design/liquid-logo",
+      "url": "https://github.com/paper-design/liquid-logo",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "ui"
+    },
+    {
+      "repo": "dashersw/liquid-glass-js",
+      "url": "https://github.com/dashersw/liquid-glass-js",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "ui"
+    },
+    {
+      "repo": "pmndrs/react-three-fiber",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "ui"
+    },
+    {
+      "repo": "yihui-dev/awesome-opus5-5-videos",
+      "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "video"
+    },
+    {
+      "repo": "mexicat/pdoom-video",
+      "url": "https://github.com/mexicat/pdoom-video",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "video"
+    },
+    {
+      "repo": "JohnHeibel/PDoomVideo",
+      "url": "https://github.com/JohnHeibel/PDoomVideo",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "video"
+    },
+    {
+      "repo": "Vincentwei1021/mg-styles-15",
+      "url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "video"
+    },
+    {
+      "repo": "JohnHeibel/ClaudeAnimationBase",
+      "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "video"
+    },
+    {
+      "repo": "athemeroy/awesome-claude-5-5-videos",
+      "url": "https://github.com/athemeroy/awesome-claude-5-5-videos",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "video"
+    },
+    {
+      "repo": "joeseesun/opus-video-prompts",
+      "url": "https://github.com/joeseesun/opus-video-prompts",
+      "status": "reference-only",
+      "license": "not evaluated; no content copied",
+      "category": "video"
+    },
+    {
+      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
+      "status": "ancillary-reference-only"
+    },
+    {
+      "url": "https://github.com/cursor/plugins",
+      "status": "pstack-ancillary-not-resolved-to-specific-path"
+    },
+    {
+      "url": "Scrolltide",
+      "status": "paid-excluded"
+    },
+    {
+      "url": "unknown truncated links",
+      "status": "unresolved-not-guessed"
+    }
+  ],
+  "files": [
+    {
+      "path": "sources/elayadesign/ai-design-skills/LICENSE",
+      "repo": "elayadesign/ai-design-skills",
+      "commit": "5e578402da175cdc539c900e4b09ceecfadcb37c",
+      "upstream_path": "LICENSE",
+      "git_blob": "9ff21c8c5b2e713c357d3e15e641172a211eac21",
+      "sha256": "5f9af6ce7083838497676a8dfa651ad8e2559fdabd4586afc73587beec476b0e",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/elayadesign/ai-design-skills/skills/design-to-motion/SKILL.md.txt",
+      "repo": "elayadesign/ai-design-skills",
+      "commit": "5e578402da175cdc539c900e4b09ceecfadcb37c",
+      "upstream_path": "skills/design-to-motion/SKILL.md",
+      "git_blob": "2f283b20f4b89eb6e98dfaba5824a940134a6238",
+      "sha256": "7c34ee4ca4c9a0e535217431a5547cc2e2a9bb692de4c81243a302843d3d68b6",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/elayadesign/ai-design-skills/skills/landing-page-design/SKILL.md.txt",
+      "repo": "elayadesign/ai-design-skills",
+      "commit": "5e578402da175cdc539c900e4b09ceecfadcb37c",
+      "upstream_path": "skills/landing-page-design/SKILL.md",
+      "git_blob": "39caa206ac2b179b110562db65e3e3c79a759fb5",
+      "sha256": "203569792660ab6d71dcb2e4fa673c0c7a0df7c99801d04ab419a4cb08aceb2c",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/anthropics/skills/skills/frontend-design/LICENSE.txt",
+      "repo": "anthropics/skills",
+      "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "upstream_path": "skills/frontend-design/LICENSE.txt",
+      "git_blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/anthropics/skills/skills/frontend-design/SKILL.md.txt",
+      "repo": "anthropics/skills",
+      "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "upstream_path": "skills/frontend-design/SKILL.md",
+      "git_blob": "a5333457c414d20d625f307df945842c0952ecc3",
+      "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/brand/SKILL.md.txt",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "upstream_path": ".claude/skills/brand/SKILL.md",
+      "git_blob": "3eddf309084e6c4493fa19a6b31e755703ba5e86",
+      "sha256": "1c24139633e2ebf11da4f97eaeb1c0564f8658a40b3ad779387a5b8c6cb76dbc",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/design-system/SKILL.md.txt",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "upstream_path": ".claude/skills/design-system/SKILL.md",
+      "git_blob": "804e553325fedc49dd7e75c30c6cffeebaa6650b",
+      "sha256": "8aa5ff93320559a6e5289d37b6b06b3307737dbfb4a6f3fc44135c705613c511",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/design/SKILL.md.txt",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "upstream_path": ".claude/skills/design/SKILL.md",
+      "git_blob": "0dda90057cd5aa19b127c51ac1227fbf8a1465c2",
+      "sha256": "e93fe3683b7fa18a9bfcd00c0dc6e12c6859be07b7bfe20145f96ea49b72da13",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/slides/SKILL.md.txt",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "upstream_path": ".claude/skills/slides/SKILL.md",
+      "git_blob": "52d345d1f4ab5fde70b38fdd0601ad42ef0449f1",
+      "sha256": "86c07f19ec09f79441d3837e909cfcd51034b83bdcc88094c15e652be1e765cb",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/ui-styling/LICENSE.txt",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "upstream_path": ".claude/skills/ui-styling/LICENSE.txt",
+      "git_blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/ui-styling/SKILL.md.txt",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "upstream_path": ".claude/skills/ui-styling/SKILL.md",
+      "git_blob": "b5a9acb9643e10b3629c0b9cac7e616c1080b597",
+      "sha256": "625e302c60ee8f2e22d56cbe638c4a739e2657f566dae42689503ad517c30f1e",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/SKILL.md.txt",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "upstream_path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "git_blob": "41f8e2fd7f8c568228d0b55186ebe3f7b4007377",
+      "sha256": "ea087c341bfb5b23195c7302027268ede86da802554c18a5c4896a6017b439f9",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/LICENSE",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "upstream_path": "LICENSE",
+      "git_blob": "1e71cbf26660f31903807d099fe902c098fc7e4c",
+      "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/banner-design/SKILL.md.txt",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+      "upstream_path": ".claude/skills/banner-design/SKILL.md",
+      "git_blob": "79fa5ee1884ce1b9f76627a1bea073d3dd67ee7b",
+      "sha256": "ccb89ddc848f60bfe630cb19dfe3e062df94a029467a9b15259f2761019ac5c4",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Nutlope/hallmark/LICENSE",
+      "repo": "Nutlope/hallmark",
+      "commit": "7ec868225c6caa040558c321ee0fefa0e73f83a8",
+      "upstream_path": "LICENSE",
+      "git_blob": "f4bfc53d8d773d3b10d95c2d58a5773dd4e2f3aa",
+      "sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Nutlope/hallmark/skills/hallmark/LICENSE",
+      "repo": "Nutlope/hallmark",
+      "commit": "7ec868225c6caa040558c321ee0fefa0e73f83a8",
+      "upstream_path": "skills/hallmark/LICENSE",
+      "git_blob": "f4bfc53d8d773d3b10d95c2d58a5773dd4e2f3aa",
+      "sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+      "repo": "Nutlope/hallmark",
+      "commit": "7ec868225c6caa040558c321ee0fefa0e73f83a8",
+      "upstream_path": "skills/hallmark/SKILL.md",
+      "git_blob": "d27771723e827baa5e2b34d01492783a42df9174",
+      "sha256": "25a1ff92d925b2389e8409f42fb8ad7e033fceca8b5d1f07ed4ca4c28da53dc3",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/find-animation-opportunities/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/find-animation-opportunities/SKILL.md",
+      "git_blob": "d3b030fbca9abad9220a032f72d425c6b7fa2de8",
+      "sha256": "d52a377819b84a71930f0c822cfe2849f40301605a2d5c7eccbfa3b257700df2",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/improve-animations/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/improve-animations/SKILL.md",
+      "git_blob": "d6e77f37272329af0cc36f9eeedbe5226e86ce63",
+      "sha256": "73962447464433476343e2c12cd08ab39cc99a9e5f3c118c5fb54ed897574ef6",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/mobile-native/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/mobile-native/SKILL.md",
+      "git_blob": "94bba21fcb990b850e06effbf5709c96a07446ad",
+      "sha256": "888b7651d66d66dbac4e72b7c554638eb19bd971d686d6cbdf030a5ef3788f55",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/pick-ui-library/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/pick-ui-library/SKILL.md",
+      "git_blob": "5e0028e988b88d2a88a019fdc978b4732243e467",
+      "sha256": "675fdce308683256ed617351a9b74d23457a5fbd0a562d9831b9c764b8c5e682",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/prototype/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/prototype/SKILL.md",
+      "git_blob": "dbcc1a23c66933f7372c0aacbce2b0d7cc6100b6",
+      "sha256": "bba39c955eb1871c5a02733976ceec5d0324198e0812e667604756489c89f7b9",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/review-animations/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/review-animations/SKILL.md",
+      "git_blob": "577a64397267ce20960de2202950594d5bd6f9b6",
+      "sha256": "6ff590d29e436766135aa3d137be1fac2a867165c7257fc315b189361f1873af",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/write-swift/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/write-swift/SKILL.md",
+      "git_blob": "a09a8f693304fe1c04ed56d61dde9833a516849e",
+      "sha256": "16a4b6adb74e338e55e704ce5753ad54d825438b8a63930eeaede9f3c04c9447",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/animate-expo/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/animate-expo/SKILL.md",
+      "git_blob": "78b39e1d22e8c3c15be96ccebe04bf39792f3455",
+      "sha256": "9a01a91701e6563c67677dde6b66ab30f066a5341d42c21a90ba51d99679274a",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/animate/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/animate/SKILL.md",
+      "git_blob": "7c3b20c6ed681b2d47c9ca9e3ee0e659ed47d032",
+      "sha256": "b8ede161270458e6ae2e45e8a1985373515d4c63de5568ddb0f9012d7634356c",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/animation-performance/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/animation-performance/SKILL.md",
+      "git_blob": "d688dd7c3ba143c6ae17efd2bc665380d5252c5a",
+      "sha256": "ceb9dd3fe912615830f725a0120ccf8d012d15a6218001a5cd6c15d38e39a957",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/animation-vocabulary/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/animation-vocabulary/SKILL.md",
+      "git_blob": "5ab2976514c74a194ebf069506d95ff3a5a0084f",
+      "sha256": "40d2b27adfdfeb0570a9f20e7d0255109d9233c50603878bcd0dcd04c923fd94",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/apple-design/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/apple-design/SKILL.md",
+      "git_blob": "adf68c517f2d7d2781587d619de07f4de286da57",
+      "sha256": "77bb63b7043bb93aca2ff4ab040c249484eef35682bb6ff7163433c31d30adc7",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/ask-sonner/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/ask-sonner/SKILL.md",
+      "git_blob": "6cf9217f409315466ecfd7796de4591879983637",
+      "sha256": "39f3ee185b3aa2cf70a689052ff078953ce7ba5915ed7a9391d232e9d4dcf57f",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/break-ui/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/break-ui/SKILL.md",
+      "git_blob": "091a28d488662d2451131f1aaa60a6dcd2391932",
+      "sha256": "e7eec1d70ac56a04255e9c0dbe98084ea3d544cc04aaad34f32c95d6fa9dff5e",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/emil-design-eng/SKILL.md.txt",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "skills/emil-design-eng/SKILL.md",
+      "git_blob": "62ce902af8dd32c590ea7203e9ab2edb1d6ef81a",
+      "sha256": "ffbe68e6007fb42cb8149f089b400a1ca007d59ba23e8948e2be4476f3175939",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/emilkowalski/skills/LICENSE",
+      "repo": "emilkowalski/skills",
+      "commit": "2d228630ba1446365f614a108cb8252f1feda202",
+      "upstream_path": "LICENSE",
+      "git_blob": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+      "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-ux-copy/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-ux-copy/SKILL.md",
+      "git_blob": "efa7eecf93b7c08dff3c33f7a2bf7b1f6f8ae554",
+      "sha256": "7a17e03e158ace46461e1ce046f79e2e1c0d63c65f8155f4ff2fa0161be6b40f",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-web-performance/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-web-performance/SKILL.md",
+      "git_blob": "aa7569b856e94c9da80e40bc056ccef5f54f40c3",
+      "sha256": "1d2a07263d33ce98cc708a2d056eadb1636e9a78d9ad04a93896630bf6ec5213",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-code-review/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-code-review/SKILL.md",
+      "git_blob": "829a18cf3306122837f020ae5c117d3750e95d2a",
+      "sha256": "7a647e00feb492427300c93f911425dca6f22e5e9a4cf4b023468791154671ad",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-color/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-color/SKILL.md",
+      "git_blob": "124a880192db978c7ba5f60d59015ab3d8206947",
+      "sha256": "e56ad74bef333f3d328a752f840f4e70240f3519f3a56dc585b26d2395be9482",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-design-review/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-design-review/SKILL.md",
+      "git_blob": "cf894f70b01d223246af09ffe886217fced1d409",
+      "sha256": "9082d8464ad0f5aafd8aace266a4369e9690f95c72a4f8267272a730a5012056",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-design-system/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-design-system/SKILL.md",
+      "git_blob": "47fd3e6dddaeb6d8b950e58a8f8d0f15a9d8fb48",
+      "sha256": "e8962e5db14e5714e8d592dda94fbf5dda026abe40b944fea01b5b96b21ab463",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-gsap/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-gsap/SKILL.md",
+      "git_blob": "24b426b3160e091602aa84e39a919c304e193697",
+      "sha256": "648b1b14375061b643fa1f45a2f65ac12edd0bd6c9a489f24f60cd21f547ef5f",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-landing-page/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-landing-page/SKILL.md",
+      "git_blob": "f36bcfeddcf84d6ed80bee557c4df4e8a0b675de",
+      "sha256": "1df0cf49cff462ecc9139aa179d01f0e3e62824e1ca1ef13bc40f71e114b5a62",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-motion/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-motion/SKILL.md",
+      "git_blob": "9ae425020a393b64988504dcc17b3e3363083fa7",
+      "sha256": "c8b4f6ae093ebee73b2ac401dbbbb8f80dba18a407ee938c1616e812fddd5d18",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-typography/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-typography/SKILL.md",
+      "git_blob": "e3d57563e671b578c96548b2b7c356027f83f771",
+      "sha256": "8c9ce32d56237ade84985868db6cc5753082987a9cd1e67d0e2bbb8bc2e3e648",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/japanese-minimal/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/japanese-minimal/SKILL.md",
+      "git_blob": "a26bf25ad807502342a8a5b939d1a7ea549f5ebc",
+      "sha256": "7b96ba5a48afd7d4e69f79f589f95e4fa6874384db0762c6d90b5cad0e1a6465",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/neo-brutalism/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/neo-brutalism/SKILL.md",
+      "git_blob": "b7f82d8064ce588657a6067eacb34f42a713e483",
+      "sha256": "bc71fa3bba394f4a314b244003eabfad4a705caaee407a277f721267b14deb2e",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/playful-color/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/playful-color/SKILL.md",
+      "git_blob": "9ebc6fff534b01ea818b57ba43dbe0a5e01d9d82",
+      "sha256": "4e0b86bd1842d2cd300d6b22d3d069b48070c10a704a027453c88f6d5a21cdab",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/quiet-luxury/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/quiet-luxury/SKILL.md",
+      "git_blob": "e968647bc8d6063b1660762e981aa57f415c8c6e",
+      "sha256": "3f439a21dbb284554449563c05cb2da6fab9b156bd08a2ab5168b4c5cc781468",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/retro-print/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/retro-print/SKILL.md",
+      "git_blob": "583c6f548d8c6e70c0bc404d68ae0da987675add",
+      "sha256": "9036bd4daf53dd27a7e2c05d9c1d158a6a8aa0e67a2ea5d49f6f8b7b34ff1731",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-accessibility/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-accessibility/SKILL.md",
+      "git_blob": "fb0a26930d274313598ac666e979385e50f7b8da",
+      "sha256": "4d293f850d91330f98812ec6a36110ddbd9d2337f58719d32e9731a4ea519558",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-brand-identity/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-brand-identity/SKILL.md",
+      "git_blob": "806eada39406fc1ad683823e9bfb779837944292",
+      "sha256": "f21fd39579be578597f4ed73b10837c7a6ddfbabeee003d131a85c9d52171b8a",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-code-craft/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/taste-code-craft/SKILL.md",
+      "git_blob": "727a3626713e8de07cbac08f7374fc645f8264fa",
+      "sha256": "e03ebe7c3b60ed43937405106c6632901beecd278f8b1bfa3d84bf17252f38dc",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/LICENSE",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "LICENSE",
+      "git_blob": "fe704460ea5cf3b259402a25b774349b6dbec11d",
+      "sha256": "7a0f09be6768f60fd7c01ecab6af369614c224061ffc76792ef06881493bb4a2",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/brutalist-industrial/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/brutalist-industrial/SKILL.md",
+      "git_blob": "faf2e3476e04fcdbfdd11ee9ce8d8d0baa27ddfd",
+      "sha256": "7e16d97e74a303d62d572ad02c155d65dccd478fcf3372416765585b12ed0702",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/cinematic-motion/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/cinematic-motion/SKILL.md",
+      "git_blob": "16ec00da85980f927391469510fdd1c684e2aa8d",
+      "sha256": "b5e4b30e362c14e319f3c14eb725ce6b35d1f733c3314a1b5d0b592d39664fed",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/corporate-trust/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/corporate-trust/SKILL.md",
+      "git_blob": "694a1e45ada19be250769c025f9e108d607ae80d",
+      "sha256": "4b692ddc70c655486fdafda1271d9d068f24f9d2f137d19e1e4ea953a8f7f13b",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/dark-tech/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/dark-tech/SKILL.md",
+      "git_blob": "bb4e5bc10fb786edc25cfd6739c919711a040ed9",
+      "sha256": "6b856e651ba2a90a8bfe901ec206aa9ea262904eecf6454bf6f073e06ebee3e4",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/design-taste/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/design-taste/SKILL.md",
+      "git_blob": "d6bac0ab1e3df4466153a5ba64ce1001a804910b",
+      "sha256": "c848bbddfdea89962da7b90faf53e033e9b2a8c1944f5dc98dbd78aeb758489f",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/editorial-minimal/SKILL.md.txt",
+      "repo": "madebymustafa/design-taste",
+      "commit": "c4a6bff0871eb4b15371b0e7d2751628b0ed4608",
+      "upstream_path": "skills/editorial-minimal/SKILL.md",
+      "git_blob": "880e5cea0f765e84451b5ab3cfc6d61665c7efb5",
+      "sha256": "fd6c52053a992de985d5053278994784088f20bf9e76e1224ad9c75cdd8e3676",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill/LICENSE",
+      "repo": "Leonxlnx/taste-skill",
+      "commit": "12af471f627f866411b4bd785b19646d3672784c",
+      "upstream_path": "LICENSE",
+      "git_blob": "48a2f6640b81ff8eca9ce7f6a96337692713ef5b",
+      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill/skills/taste-skill/SKILL.md.txt",
+      "repo": "Leonxlnx/taste-skill",
+      "commit": "12af471f627f866411b4bd785b19646d3672784c",
+      "upstream_path": "skills/taste-skill/SKILL.md",
+      "git_blob": "d8444f13b76be100b3b088dfdae738e85288d6b6",
+      "sha256": "3435ed963b15a1b6447746ec8844ab2cd38d8d2e8ead3451937f42df01e408c4",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+      "repo": "pbakaus/impeccable",
+      "commit": "414603bf14c7a344edb466bb1f85690c77ce8b7d",
+      "upstream_path": ".claude/skills/impeccable/SKILL.md",
+      "git_blob": "ff0426b809d4d028b2183495665dd252f86a95e1",
+      "sha256": "a2ba4387401c11dc28fd58d4962df1a8dd39d5c3b1fdca45549171c6c26d6e4e",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/pbakaus/impeccable/LICENSE",
+      "repo": "pbakaus/impeccable",
+      "commit": "414603bf14c7a344edb466bb1f85690c77ce8b7d",
+      "upstream_path": "LICENSE",
+      "git_blob": "bb3f6d23b1f8025514a62a12b51b47d73e3c9aa9",
+      "sha256": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop/SKILL.md.txt",
+      "repo": "miqdadbadjuber/anti-slop",
+      "commit": "5ca57fe37c60670064abf3beae775e3dad6687a1",
+      "upstream_path": "skills/antislop/SKILL.md",
+      "git_blob": "dce85417355cc61b9d6a6e3d9f2714eec9f5c0d0",
+      "sha256": "64a1ff70bafbfb7a105083cdff0026a6f09baf7e19d3aa1bc3e880cf7233f90c",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/LICENSE",
+      "repo": "miqdadbadjuber/anti-slop",
+      "commit": "5ca57fe37c60670064abf3beae775e3dad6687a1",
+      "upstream_path": "LICENSE",
+      "git_blob": "5fdb95f1efdbd865b9e8958d6ec5f20a06bcb951",
+      "sha256": "9fd83fb1fda52ca0094b96e2ed5a3d6c42a81b95a6c6326553f5bbe570f443de",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop-code/SKILL.md.txt",
+      "repo": "miqdadbadjuber/anti-slop",
+      "commit": "5ca57fe37c60670064abf3beae775e3dad6687a1",
+      "upstream_path": "skills/antislop-code/SKILL.md",
+      "git_blob": "3d5efdbcc7b491f2c22578e1b8d1199f98d94b9a",
+      "sha256": "004933009d352710dcbea7817101d5c188474a442e3ece26a6e0c18d3223898f",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop-copywriting/SKILL.md.txt",
+      "repo": "miqdadbadjuber/anti-slop",
+      "commit": "5ca57fe37c60670064abf3beae775e3dad6687a1",
+      "upstream_path": "skills/antislop-copywriting/SKILL.md",
+      "git_blob": "9020bba21099e2dbbc64f6e40d481e4e82e5cd06",
+      "sha256": "2434a6fb0603dea1e62d4c1968382def47af779bd0e43b2130edd49df41ba444",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop-human/SKILL.md.txt",
+      "repo": "miqdadbadjuber/anti-slop",
+      "commit": "5ca57fe37c60670064abf3beae775e3dad6687a1",
+      "upstream_path": "skills/antislop-human/SKILL.md",
+      "git_blob": "273bbf90491e37016e3890d648dd2e17468be0ca",
+      "sha256": "cfa37d69600e08d37561163d8b794019204f1db1ccb6127bd2a6da23036401b6",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop-layoutmobile/SKILL.md.txt",
+      "repo": "miqdadbadjuber/anti-slop",
+      "commit": "5ca57fe37c60670064abf3beae775e3dad6687a1",
+      "upstream_path": "skills/antislop-layoutmobile/SKILL.md",
+      "git_blob": "6aeaaaf2ab24a14a0faab0a787e46a745fff5c95",
+      "sha256": "8613395a5109f637837f5c24f0ce5e58a96df1c2567a9f7666fcaecc47ff39cd",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop-ui/SKILL.md.txt",
+      "repo": "miqdadbadjuber/anti-slop",
+      "commit": "5ca57fe37c60670064abf3beae775e3dad6687a1",
+      "upstream_path": "skills/antislop-ui/SKILL.md",
+      "git_blob": "b263e8a4df7456d23183a183710c7c71ad393ee0",
+      "sha256": "47d9892771253f544f7eb2e40af35fd5c31407dcd8c048183bbd1de5a00a4bbe",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Jakeschincariol/replica-skill/LICENSE",
+      "repo": "Jakeschincariol/replica-skill",
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "upstream_path": "LICENSE",
+      "git_blob": "ac31f09aba721de8d139c7bef3d5024421426472",
+      "sha256": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Jakeschincariol/replica-skill/replica-brand/SKILL.md.txt",
+      "repo": "Jakeschincariol/replica-skill",
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "upstream_path": "replica-brand/SKILL.md",
+      "git_blob": "08933c7cfd2b570b084a890c7874fc2c3372120c",
+      "sha256": "3838f17043dc395f75cf3c4f615f2a64455f15e1e9693f499b8b5b0d28711ead",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Jakeschincariol/replica-skill/replica-design/SKILL.md.txt",
+      "repo": "Jakeschincariol/replica-skill",
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "upstream_path": "replica-design/SKILL.md",
+      "git_blob": "cfb3df4161d770770e5440f3d1d22344e24747f4",
+      "sha256": "34f0375bef33a713267e8543b4c4ffd669c59cf0a0b9999c7fb70451b2a5f4d4",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Jakeschincariol/replica-skill/replica-diff/SKILL.md.txt",
+      "repo": "Jakeschincariol/replica-skill",
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "upstream_path": "replica-diff/SKILL.md",
+      "git_blob": "1322d76e6f383171808491f691dbdc477f250343",
+      "sha256": "bd9fc956c347233fb17698fd5ed22caabfc0a35a210b90b9eea874f033ef1c30",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Jakeschincariol/replica-skill/replica-recon/SKILL.md.txt",
+      "repo": "Jakeschincariol/replica-skill",
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+      "upstream_path": "replica-recon/SKILL.md",
+      "git_blob": "e877302e106c839b81835edaa2a409cd239c52e3",
+      "sha256": "b1fd6a60cf0bcd481f6828453da24b9d9f0935ec6e883741e5f620259f13ff40",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+      "repo": "superdesigndev/superdesign-skill",
+      "commit": "f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b",
+      "upstream_path": "skills/superdesign/SKILL.md",
+      "git_blob": "d9d65059140bd526c52f084c7309ff6c4bd367d4",
+      "sha256": "f782f8776dbf7277cea88d77ea6dfc35bc0437b02a094ef79bbcfc716ef8c567",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/superdesigndev/superdesign-skill/LICENSE",
+      "repo": "superdesigndev/superdesign-skill",
+      "commit": "f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b",
+      "upstream_path": "LICENSE",
+      "git_blob": "c08a796ba95152c4725fea852f68d592076b2f5f",
+      "sha256": "40ef0633533bfca94a5152b8ecc9032beb30533cab3575e4f14f324ecd94afab",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/marvkr/better-design/LICENSE",
+      "repo": "marvkr/better-design",
+      "commit": "175e7ba49bcf83857abc32933686b5aa3abb197e",
+      "upstream_path": "LICENSE",
+      "git_blob": "22ce4e3ebaa81fed2e92113e1202ec285eabf237",
+      "sha256": "5546dea80062ab23224f8f2dcc84792f9a584998763b66f487cf3904ee249777",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/marvkr/better-design/skills/better-design/SKILL.md.txt",
+      "repo": "marvkr/better-design",
+      "commit": "175e7ba49bcf83857abc32933686b5aa3abb197e",
+      "upstream_path": "skills/better-design/SKILL.md",
+      "git_blob": "4c47505edde43ee0b15b753bf1c2e09b84cd7287",
+      "sha256": "aa8f5fd1146f87c4e6f89ae0218232fae98c409805829023798cefb3a1fc2735",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Manavarya09/design-extract/LICENSE",
+      "repo": "Manavarya09/design-extract",
+      "commit": "d2c28da8aae3098a7f7dc02fb4355f3f803edb6c",
+      "upstream_path": "LICENSE",
+      "git_blob": "b3301040571a69c1dee504ab0e42edb1f9b4eb46",
+      "sha256": "ba6f1ac9806736ee52f462f070d1503fde5e73330b2aa7c6d0d13cacb9605217",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Manavarya09/design-extract/skills/extract-design/SKILL.md.txt",
+      "repo": "Manavarya09/design-extract",
+      "commit": "d2c28da8aae3098a7f7dc02fb4355f3f803edb6c",
+      "upstream_path": "skills/extract-design/SKILL.md",
+      "git_blob": "9fe3b068dc7eaec1dabcb7e83c3149fad90eeb1b",
+      "sha256": "b15b264a0ad220623b29f83e457a4251882df3d3c1314e6bd6a10ffdcf13a070",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/slideshow/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": "skills/slideshow/SKILL.md",
+      "git_blob": "3a53c1e211e1a016949bcddc87b4bb09eef2d53f",
+      "sha256": "4525f1a0d468f91957b638f14599c37f4af5e00c9b3c4df519a1cbe16101c908",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/LICENSE",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": "LICENSE",
+      "git_blob": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+      "sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/figma/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": "skills/figma/SKILL.md",
+      "git_blob": "2a33e19bee8715a5225f6743d91a828aa8b66ea2",
+      "sha256": "d9537758a88bf3cbfc5699167742e437a6791c57c0180556c930ec6c3aae0ab6",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/hyperframes-cli/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": "skills/hyperframes-cli/SKILL.md",
+      "git_blob": "7f51bc528abc5bb4f3e9659de97332dfea9047ca",
+      "sha256": "44a48ccfa4cbd4f4234f8306c96268a4be56a0f2376abedbf31d2167b3c21286",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/hyperframes-registry/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": "skills/hyperframes-registry/SKILL.md",
+      "git_blob": "57f14bdde2566683b236c68eb7f81e7e43abdc7e",
+      "sha256": "1c7b27632c9ea9febaafc2d9af073b377029f46be4bee70d75b5e713eb698423",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/hyperframes/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": "skills/hyperframes/SKILL.md",
+      "git_blob": "e0a01d0f3ae13e1c4b4501a1ed465a12659037b1",
+      "sha256": "180ce4eea5f33f1617105c92e2690a5a2320abf624c263186ec0cb1a78a919ef",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/media-use/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": "skills/media-use/SKILL.md",
+      "git_blob": "53fe2edcf5ebf9d47dd1e4de2c2f43694f471232",
+      "sha256": "ef3976a02ff516d8e5ed0b7fff19d4bbf9358264233bace33fdacaa3aa7f37de",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/remotion-to-hyperframes/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": "skills/remotion-to-hyperframes/SKILL.md",
+      "git_blob": "283b03619d8ab26480faeb0884e10faac85fbc4b",
+      "sha256": "f6fb227e1a5d4fc47ed5375a24efc7bbc55b47a1ac2593825e63e34f6155ca63",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/captions-overlay/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": ".claude/skills/captions-overlay/SKILL.md",
+      "git_blob": "81ac373e90cb6b17e277569a6d38b5ddb02aa72e",
+      "sha256": "95edff863c75088bb9f603790fb9991e5ef1a2b1887ecff04e499031c7e46655",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/changelog-video/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": ".claude/skills/changelog-video/SKILL.md",
+      "git_blob": "6eb6bb73fbf404d5dbc0e378e4a8bbe50144012a",
+      "sha256": "5f8ca7a413e53616727408d34dcee770bda6cabe37cfe24034e2b49e041c2121",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/cut-the-curve/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": ".claude/skills/cut-the-curve/SKILL.md",
+      "git_blob": "c69e03b3f45a4d009c1fdbf543a3f17b1c08edd8",
+      "sha256": "c97df202caea16949a54afdcbc7007c60063028f73bb56ffeaec630ccb0d5145",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/motion-doctrine/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": ".claude/skills/motion-doctrine/SKILL.md",
+      "git_blob": "660f0f68fd6bb713b12ce7da2cd8894cc502c98c",
+      "sha256": "d4d20aa33a57784154ffe55b83424037842269e59cc1e821c1b18bd541877142",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/oversized-cursor/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": ".claude/skills/oversized-cursor/SKILL.md",
+      "git_blob": "d1018c5072de2342dd31a5c0dbf933968b480216",
+      "sha256": "a176b1f251c37908a3a4dc88c76fb389b100a33447b7d2743e4c9acc08a252fe",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/seam-craft/SKILL.md.txt",
+      "repo": "heygen-com/hyperframes",
+      "commit": "c618724a5f066d3dbe0aee0ac334434d1c59e961",
+      "upstream_path": ".claude/skills/seam-craft/SKILL.md",
+      "git_blob": "a1890d62ab732ba89caa0573c397ca4d4c5d01ca",
+      "sha256": "c5aa27c6d6c088fa0bec2941692927975dcd382bc568f6f0ba8518e049e092fe",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/lemomo-ai/lemo-opuscar/LICENSE",
+      "repo": "lemomo-ai/lemo-opuscar",
+      "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+      "upstream_path": "LICENSE",
+      "git_blob": "5ba3cce5467fd31494d7e117662de08f477e372a",
+      "sha256": "14c9ff6f14bfb2391e74fedb01c256891d2a3bba1c2acf5789901bdf77e54e33",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/lemomo-ai/lemo-opuscar/plugin/skills/lemo-opuscar/SKILL.md.txt",
+      "repo": "lemomo-ai/lemo-opuscar",
+      "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+      "upstream_path": "plugin/skills/lemo-opuscar/SKILL.md",
+      "git_blob": "89b1a84f849cfbbb872696d767f917273d9a5b83",
+      "sha256": "9036c5fd58ac3c3acc30b9183ed3a415829755a59d66b259a2b13a9fde5dd7c4",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/LICENSE",
+      "repo": "Leonxlnx/taste-skill-classics",
+      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "upstream_path": "LICENSE",
+      "git_blob": "48a2f6640b81ff8eca9ce7f6a96337692713ef5b",
+      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/brutalist-skill/SKILL.md.txt",
+      "repo": "Leonxlnx/taste-skill-classics",
+      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "upstream_path": "skills/brutalist-skill/SKILL.md",
+      "git_blob": "119030a65f7ef7e0eccf290e269ffaebbcdcca8e",
+      "sha256": "8b96e9a6fedd905066f6acd3fdbf157dd5510074fbefde331e26a7132fe1b99b",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/gpt-tasteskill/SKILL.md.txt",
+      "repo": "Leonxlnx/taste-skill-classics",
+      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "upstream_path": "skills/gpt-tasteskill/SKILL.md",
+      "git_blob": "c9a72395c9024d4d2398238f0d8b37495228fb7d",
+      "sha256": "7d630a777b980971521c4a7619a631aa67dd6f713592e57c12473a8caa505238",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/minimalist-skill/SKILL.md.txt",
+      "repo": "Leonxlnx/taste-skill-classics",
+      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "upstream_path": "skills/minimalist-skill/SKILL.md",
+      "git_blob": "e6902a6428723cfd98746eb08c5092bbd520ade3",
+      "sha256": "5746722f8f0e70154790123247efc3f4711c301cbfc1bf2400d5c6d7ab042f99",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/soft-skill/SKILL.md.txt",
+      "repo": "Leonxlnx/taste-skill-classics",
+      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "upstream_path": "skills/soft-skill/SKILL.md",
+      "git_blob": "78a7a4a69665fcd3f6a6135c749d27fa64057b66",
+      "sha256": "b981812482285acffba3a8d4d762c2af3d3e7b88350cb6816fdbd583e825e973",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/stitch-skill/SKILL.md.txt",
+      "repo": "Leonxlnx/taste-skill-classics",
+      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "upstream_path": "skills/stitch-skill/SKILL.md",
+      "git_blob": "4f4e5a33a6acc5d6257b56a5edb7db219caa5f2e",
+      "sha256": "c8b140c2db87e23a7bfe06b1bac891b95dcb5f1401560d6a2f8f7dc70a3f4cbd",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/taste-skill-v1/SKILL.md.txt",
+      "repo": "Leonxlnx/taste-skill-classics",
+      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "upstream_path": "skills/taste-skill-v1/SKILL.md",
+      "git_blob": "fe03fc42f4c46409fe2d4e224f4d6bab1b794b23",
+      "sha256": "37251703683f2f5407062b822133d379e4a020612940561eb4fba89a750d2328",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/taste-skill-v2-experimental/SKILL.md.txt",
+      "repo": "Leonxlnx/taste-skill-classics",
+      "commit": "5e08c9383dc4ad7fc0df70e1ac8cfa09ec356305",
+      "upstream_path": "skills/taste-skill-v2-experimental/SKILL.md",
+      "git_blob": "1f2c70c8701a0769e4e81e15c1a7e842024e837e",
+      "sha256": "2298b5a24b44fc8e6aeed996a48c2beebe2f9b89f7c1eb924824b92b79341971",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/imagegen-skills/LICENSE",
+      "repo": "Leonxlnx/imagegen-skills",
+      "commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "upstream_path": "LICENSE",
+      "git_blob": "48a2f6640b81ff8eca9ce7f6a96337692713ef5b",
+      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/imagegen-skills/skills/brandkit/SKILL.md.txt",
+      "repo": "Leonxlnx/imagegen-skills",
+      "commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "upstream_path": "skills/brandkit/SKILL.md",
+      "git_blob": "0c455f9109eacb21dbaae3386f85e7f498227151",
+      "sha256": "9584a127e535c90b686c8dcb5a707ede586dac6791fbf92cfd118c5fea96f9a0",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/imagegen-skills/skills/image-to-code/SKILL.md.txt",
+      "repo": "Leonxlnx/imagegen-skills",
+      "commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "upstream_path": "skills/image-to-code/SKILL.md",
+      "git_blob": "d19f8de112252ea88724c540647cad85b7653d46",
+      "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/imagegen-skills/skills/imagegen-frontend-mobile/SKILL.md.txt",
+      "repo": "Leonxlnx/imagegen-skills",
+      "commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "upstream_path": "skills/imagegen-frontend-mobile/SKILL.md",
+      "git_blob": "9d8d55f3ca7a77e18329922ea8a67694dee52ebb",
+      "sha256": "8a33389979f3074fa0926678e266ad2eb9234624472254469fc1ad916b9caa24",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/Leonxlnx/imagegen-skills/skills/imagegen-frontend-web/SKILL.md.txt",
+      "repo": "Leonxlnx/imagegen-skills",
+      "commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "upstream_path": "skills/imagegen-frontend-web/SKILL.md",
+      "git_blob": "26b293b8d0088631c41ebefde4a650768d01cf22",
+      "sha256": "6b5c2256522fdba1e3313eafa3d743b960a7b13ec029d3e6586e04b23327c1f8",
+      "modifications": "Content unchanged; SKILL.md stored as SKILL.md.txt to prevent discovery."
+    },
+    {
+      "path": "sources/pbakaus/impeccable/NOTICE.md",
+      "repo": "pbakaus/impeccable",
+      "commit": "414603bf14c7a344edb466bb1f85690c77ce8b7d",
+      "upstream_path": "NOTICE.md",
+      "git_blob": "0468271c904ae334cfaf27da6f8df3d5f419a1f0",
+      "sha256": "c60a093c2845fd9fb82f9c6f742ece31f379f8190b535309d32d66c45ccffdcb",
+      "modifications": "None"
+    }
+  ]
+}

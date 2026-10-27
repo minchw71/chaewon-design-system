@@ -1,0 +1,21 @@
+{
+  "status": "proposed-unapproved",
+  "brand_name": null,
+  "logo": null,
+  "brand_palette": null,
+  "brand_typeface": null,
+  "proposed_defaults": {
+    "font": "system-ui, sans-serif",
+    "palette": "neutral grayscale",
+    "radius": "0.5rem",
+    "spacing_unit": "0.25rem",
+    "motion": "none required"
+  },
+  "approval_required": [
+    "brand identity",
+    "palette",
+    "typography",
+    "density",
+    "component conventions"
+  ]
+}

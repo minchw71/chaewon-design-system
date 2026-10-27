@@ -1,0 +1,577 @@
+{
+  "passed": true,
+  "errors": [],
+  "active_wrappers": 7,
+  "source_files_verified": 110,
+  "upstream_skills": 90,
+  "upstream_frontmatter": [
+    {
+      "path": "sources/elayadesign/ai-design-skills/skills/design-to-motion/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/elayadesign/ai-design-skills/skills/landing-page-design/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/anthropics/skills/skills/frontend-design/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/brand/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/design-system/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/design/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/slides/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/ui-styling/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/banner-design/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Nutlope/hallmark/skills/hallmark/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/find-animation-opportunities/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/improve-animations/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/mobile-native/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/pick-ui-library/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/prototype/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/review-animations/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/write-swift/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/animate-expo/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/animate/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/animation-performance/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/animation-vocabulary/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/apple-design/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/ask-sonner/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/break-ui/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/emilkowalski/skills/skills/emil-design-eng/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-ux-copy/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-web-performance/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-code-review/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-color/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-design-review/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-design-system/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-gsap/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-landing-page/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-motion/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-typography/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/japanese-minimal/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/neo-brutalism/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/playful-color/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/quiet-luxury/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/retro-print/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-accessibility/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-brand-identity/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/taste-code-craft/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/brutalist-industrial/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/cinematic-motion/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/corporate-trust/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/dark-tech/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/design-taste/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/madebymustafa/design-taste/skills/editorial-minimal/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill/skills/taste-skill/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/pbakaus/impeccable/.claude/skills/impeccable/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop-code/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop-copywriting/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop-human/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop-layoutmobile/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/miqdadbadjuber/anti-slop/skills/antislop-ui/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Jakeschincariol/replica-skill/replica-brand/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Jakeschincariol/replica-skill/replica-design/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Jakeschincariol/replica-skill/replica-diff/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Jakeschincariol/replica-skill/replica-recon/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/superdesigndev/superdesign-skill/skills/superdesign/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/marvkr/better-design/skills/better-design/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Manavarya09/design-extract/skills/extract-design/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/slideshow/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/figma/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/hyperframes-cli/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/hyperframes-registry/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/hyperframes/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/media-use/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/skills/remotion-to-hyperframes/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/captions-overlay/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/changelog-video/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/cut-the-curve/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/motion-doctrine/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/oversized-cursor/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/heygen-com/hyperframes/.claude/skills/seam-craft/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/lemomo-ai/lemo-opuscar/plugin/skills/lemo-opuscar/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/brutalist-skill/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/gpt-tasteskill/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/minimalist-skill/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/soft-skill/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/stitch-skill/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/taste-skill-v1/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/taste-skill-classics/skills/taste-skill-v2-experimental/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/imagegen-skills/skills/brandkit/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/imagegen-skills/skills/image-to-code/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/imagegen-skills/skills/imagegen-frontend-mobile/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    },
+    {
+      "path": "sources/Leonxlnx/imagegen-skills/skills/imagegen-frontend-web/SKILL.md.txt",
+      "has_frontmatter": true,
+      "has_name": true,
+      "active": false
+    }
+  ],
+  "contrast": [
+    {
+      "foreground": "#171717",
+      "background": "#ffffff",
+      "ratio": 17.93
+    },
+    {
+      "foreground": "#525252",
+      "background": "#ffffff",
+      "ratio": 7.81
+    },
+    {
+      "foreground": "#ffffff",
+      "background": "#262626",
+      "ratio": 15.13
+    },
+    {
+      "foreground": "#525252",
+      "background": "#e5e5e5",
+      "ratio": 6.2
+    }
+  ],
+  "limits": [
+    "Static structural checks only; no Claude runtime/import/sync, browser rendering or React compilation performed.",
+    "Upstream snapshots are incomplete reference entries, not activated packages.",
+    "Secret scan checks known credential patterns; no personal workspace files were inputs."
+  ],
+  "local_network_required": false
+}
